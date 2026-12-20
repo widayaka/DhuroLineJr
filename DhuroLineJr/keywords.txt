@@ -1,0 +1,97 @@
+#######################################
+# Syntax Coloring Map PWM
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+ff		KEYWORD1
+FF		KEYWORD1
+fl		KEYWORD1
+FL		KEYWORD1
+fr		KEYWORD1
+FR		KEYWORD1
+fl2		KEYWORD1
+FL2		KEYWORD1
+fr2		KEYWORD1
+FR2		KEYWORD1
+fl3		KEYWORD1
+FL3		KEYWORD1
+fr3		KEYWORD1
+FR3		KEYWORD1
+cc		KEYWORD1
+ll		KEYWORD1
+rr		KEYWORD1
+
+s0		KEYWORD1
+s1		KEYWORD1
+s2		KEYWORD1
+s3		KEYWORD1
+s4		KEYWORD1
+s5		KEYWORD1
+s6		KEYWORD1
+s7		KEYWORD1
+
+black		KEYWORD1
+BLACK		KEYWORD1
+white		KEYWORD1
+WHITE		KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+linecolor	KEYWORD2
+robot_init	KEYWORD2
+MotorType	KEYWORD2
+running_led	KEYWORD2
+ledbar0		KEYWORD2
+ledbar1		KEYWORD2
+ledbar2		KEYWORD2
+ledbar3		KEYWORD2
+ledbar4		KEYWORD2
+ledbar5		KEYWORD2
+ledbar6		KEYWORD2
+ledbar7		KEYWORD2
+ledbarSet	KEYWORD2
+readAnalogSensor	KEYWORD2
+sensorCalibration	KEYWORD2
+displayBinarySensor	KEYWORD2
+displayBinarySensorStby	KEYWORD2
+readBinarySensor	KEYWORD2
+setPIDGain	KEYWORD2
+lineTrace	KEYWORD2
+execute		KEYWORD2
+call_motor	KEYWORD2
+drive_motor	KEYWORD2
+stop_end	KEYWORD2
+homescreen	KEYWORD2
+pwm_conv	KEYWORD2
+map_brake_value	KEYWORD2
+line		KEYWORD2
+sline		KEYWORD2
+lineleft	KEYWORD2
+lineright	KEYWORD2
+lostline	KEYWORD2
+findline	KEYWORD2
+linedelay	KEYWORD2
+left		KEYWORD2
+left7		KEYWORD2
+left6		KEYWORD2
+left5		KEYWORD2
+left4		KEYWORD2
+left3		KEYWORD2
+left2		KEYWORD2
+left1		KEYWORD2
+left0		KEYWORD2
+right		KEYWORD2
+right0		KEYWORD2
+right1		KEYWORD2
+right2		KEYWORD2
+right3		KEYWORD2
+right4		KEYWORD2
+right5		KEYWORD2
+right6		KEYWORD2
+right7		KEYWORD2
+motor		KEYWORD2
+manualdrive	KEYWORD2
